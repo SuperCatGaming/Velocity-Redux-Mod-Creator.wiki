@@ -13,7 +13,9 @@
 
 ![image](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/assets/16313202/fb563b38-11db-47c2-8c08-4dcf07a1a387)
 
-Then select the folder you unzipped; it should be called "Velocity-Redux-Mod-Creator". (Note: if you have Unity Hub, you will have to add the project through that; just click "Open" and select the "Velocity-Redux-Mod-Creator" folder.)
+Then select the folder you unzipped; it should be called "Velocity-Redux-Mod-Creator". 
+> [!NOTE]
+> If you have Unity Hub, you will have to add the project through that; just click "Open" and select the "Velocity-Redux-Mod-Creator" folder.
 
 # Unity: How to use and basic functionality
   Unity can be a very complex program. However, to make a mod, you don't need to know everything about how it works.
@@ -50,13 +52,14 @@ On a trackpad, unfortunately it may be difficult or impossible to use some of th
 ![image](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/assets/16313202/a2a925df-756c-4bd3-b5c4-b220d2758af9)
 
 
-*Tip*: You can double click an object in the project hierarchy to focus the viewport on that object.
+> [!TIP]
+> You can double click an object in the project hierarchy to focus the viewport on that object.
   
   **Menu Bar**: Finally, at the top, highlighted in purple, is the menu bar. This contains a ton of useful actions, but for Velocity Redux modders, the majority the needed actions will be in the
   "Assets" menu option.
 
-  **Important note**: whenever you need to access the assets menu, there are two ways to do this. You can either access it from the menu bar (labeled "Assets"), or you can
-  right click in the project explorer. This is often notated as \[Assets > ...]
+> [!IMPORTANT]
+> Whenever you need to access the assets menu, there are two ways to do this. You can either access it from the menu bar (labeled "Assets"), or you can right click in the project explorer. This is often notated as \[Assets > ...]
 
   ## Prefabs
   Prefabs are game objects that are saved as an asset, which means they are a file in the project. Prefabs are used to create multiple independent instances of the same object.
@@ -65,14 +68,16 @@ On a trackpad, unfortunately it may be difficult or impossible to use some of th
   
   ![image](https://github.com/SuperCatGaming/Velocity-Redux-Modding-Tool/assets/16313202/3e8a2d6d-2e2b-4701-bb05-e70fdb4d8592)
 
-*Tip*: In some cases, it can be useful to have a scene in the background while you edit a prefab (such as for creating events). To do this, access the menu item \[Edit > Project Settings...]. This will open a window like this.
-
-![image](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/assets/16313202/1d62ad52-00dd-481d-93b9-09bcc05a51c6)
-
-Go to the tab labeled "Editor", scroll down if necessary until you see the "Prefab Mode" header. Change the "Regular Environment" option to the scene that you want in the background while you edit prefabs.
+> [!TIP]
+> In some cases, it can be useful to have a scene in the background while you edit a prefab (such as for creating events). To do this, access the menu item \[Edit > Project Settings...]. This will open a window like this.
+>
+> ![image](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/assets/16313202/1d62ad52-00dd-481d-93b9-09bcc05a51c6)
+>
+> Go to the tab labeled "Editor", scroll down if necessary until you see the "Prefab Mode" header. Change the "Regular Environment" option to the scene that you want in the background while you edit prefabs.
 
   ## Importing files into Unity
   Importing assets into Unity is simple. Find the files you want to import on your device's file manager. Select any files you want to import, then drag and drop them into
   Unity's project explorer. This will create the assets and their related metadata for you, making the assets available to use in your mod.
   
-  **Note**: Make sure that any assets you are using in your mod are located inside your mod's folder!
+> [!NOTE]
+> Make sure that any assets you are using in your mod are located within the correct folder. This is usually the "Mod" folder!
