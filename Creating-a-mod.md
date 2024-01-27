@@ -40,7 +40,8 @@ To add a dependency, click the "+" button.
 
 Fill out the ID and version of the mod that yours depends on.
 
-**Warning**: The dependency list is *not* checked for errors in the mod creator. However, if the game detects an error, it will not load your mod.
+> [!Warning]
+> The dependency list is *not* checked for errors in the mod creator. However, if the game detects an error, it will not load your mod.
 
 For that reason, here are some guidelines:
 
@@ -51,6 +52,7 @@ For that reason, here are some guidelines:
     * "*" by itself will match any version.
   * Don't use multiple "*".
 
-**Warning**: Using "*" to match any version can be dangerous. This is because some version of a mod may not contain the assets that your mod relies on, which could cause your mod to encounter an error.
+> [!WARNING]
+> Using "*" to match any version can be dangerous. This is because some version of a mod may not contain the assets that your mod relies on, which could cause your mod to encounter an error.
 
 The following pages in this wiki go in-depth on how each asset you want can be created and modified to your liking.
