@@ -22,7 +22,7 @@ For some mods, you may want to add custom textures or materials. Fortunately, ad
 > You can see how the changes you make affect the look of the material by looking at the display at the bottom of the inspector.
 * With RealToon
   1. To match the rest of the game, switch the shader of the material to Real Toon. At the top of the inspector, click the "Shader" dropdown.
-     Select "Universal Render Pipeline > RealToon > Version 5 > Default > Default"
+     Select \[Universal Render Pipeline > RealToon > Version 5 > Default > Default]
   1. Open the "Texture" Dropdown. If you imported a texture, add the texture to the box that says "None (Texture)"
  ![image](https://github.com/SuperCatGaming/Velocity-Redux-Modding-Tool/assets/16313202/cc53e827-425a-4611-b674-ef89b87d4910)  
  Otherwise, select a color by clicking the box next to "Main Color"
