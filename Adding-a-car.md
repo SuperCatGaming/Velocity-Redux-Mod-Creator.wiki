@@ -95,7 +95,7 @@ It should be named something like "CarPartSkin\[Name]", where \[Name] is replace
 Then you need to set the values for the script. The body renderer should be set to the part associated with the game object. To do this, expand the children of the model in the hierarchy
 and drag the part into the selection box for body renderer. You also need to specify whether the part has Levels Of Detail (LODs). This is explained [further down](##LODs).
 
-If it doesn't have LODs, you can specify the outline material (if none is provided, Outline10 is used, which is the same as the one found in the \[Common Resources > Materials > Original] folder). Unfortunately, without RealToon, you cannot provide a different outline material. (It's unlikely that you would want to anyway, as it would stand out from the style of the rest of the game). 
+If it doesn't have LODs, you can specify the outline material (if none is provided, Outline10 is used, which is the same as the one found in the \[Common Resources/Materials/Original] folder). Unfortunately, without RealToon, you cannot provide a different outline material. (It's unlikely that you would want to anyway, as it would stand out from the style of the rest of the game). 
 
 Then, you also need to specify any objects that should only be shown with the model part you selected. This can often be left empty. Note that this will not apply the same skin to the objects in the list; this will only toggle their visibility with the body renderer you selected.
 
