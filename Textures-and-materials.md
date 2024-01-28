@@ -1,5 +1,5 @@
 # Provided materials
-For your convenience, you are provided with some common materials that could aid you when you texture a car. These materials are located in \[Assets > Common Resources > Materials]. You will notice that there are two folders here. 
+For your convenience, you are provided with some common materials that could aid you when you texture a car. These materials are located in \[Assets/Common Resources/Materials]. You will notice that there are two folders here. 
 
 ## Without toon shader
 Because VRX uses a non-free shader, we could not provide it to modders. Because of this, the "WithoutToon" folder contains materials that are modified from the base game to use the a shader provided by Unity. This means that the mods which use these materials will not have the same look as the game, but it is unfortunately a trade-off that had to be made.
