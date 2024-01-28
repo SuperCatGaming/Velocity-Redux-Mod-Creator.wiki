@@ -30,7 +30,7 @@ Assuming no errors occurred, a new folder will be created in the root "Assets" d
 "SceneData" is for any asset that a scene relies on, such as textures or materials. These assets stay loaded so that scenes load properly. Only include assets that your scenes need to reduce the strain your mod places on the game and the computers running it.
 
 # Dependencies
-Mods can also depend on other mods. This is because it is possible for a mod to add content to other mods. This can be done by selecting the asset at \[Mod folder > Mod > mod.asset] and modifying the dependency list.
+Mods can also depend on other mods. This is because it is possible for a mod to add content to other mods. This can be done by selecting the asset at \[Mod folder/Mod/mod.asset] and modifying the dependency list.
 
 ![image](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/assets/16313202/b9148d30-a037-49b1-9072-2718a68ecbed)
 
