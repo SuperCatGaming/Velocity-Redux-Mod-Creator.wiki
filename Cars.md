@@ -1,3 +1,27 @@
+<details>
+<summary>Contents</summary>
+
+* [Get a model](#get-a-model)
+* [Create a prefab](#create-a-prefab)
+* [Placing the model](#placing-the-model)
+* [Placing the wheels](#placing-the-wheels)
+* [Placing the lights](#placing-the-lights)
+  * [Headlights](#headlights)
+  * [Tail lights](#tail-lights)
+  * [Boost lights](#boost-lights)
+  * [Damage smoke](#damage-smoke)
+* [Placing the WeaponHandler](#placing-the-weaponhandler)
+* [Extra model parts](#extra-model-parts)
+  * [LODs](#lods)
+* [Settings](#settings)
+  * [Audio](#audio)
+  * [Car stats](#car-stats)
+* [Skins](#skins)
+</details>
+
+***
+
+
 Cars in Velocity Redux have a lot of parts. It is strongly recommended that you create a new folder for each car.
 
 # Get a model
@@ -83,7 +107,7 @@ Finally, damage smoke. Damage smoke is the smoke that appears when the car is da
 # Placing the WeaponHandler
 The final thing to place is the "WeaponHandler" object. This is where weapons will be placed on the car. This is normally placed on the roof or the hood. This object should sit slightly inside your model, but not too far.
 
-# Extra Model Parts
+# Extra model parts
 Some models might have multiple parts that can be swapped out. These have to be skinned differently. To do this, add a new GameObject under the "Models" object by right clicking on "Models" and selecting "Create Empty".
 
 ![image](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/assets/16313202/a5582c6b-0d36-4c6c-bb5e-504ae4559110)
@@ -144,7 +168,8 @@ Let's start easy. On the "Car Audio Sources" object, you will find a script with
   * Pitch Offset: This value is added to all engine pitch values for this gear
   * Pitch Scalar: This value is multiplied to all engine pitch values for this gear
   * Pitch Curve: The pitch of the engine as the speed moves from Min Speed to Max Speed. Normally, this is linear (a straight line)
-## Car Stats
+
+## Car stats
 Select the base object (the one at the top of the hierarchy). In the inspector, there are a ton of stats for you to change to customize the performance of your car. The first thing to modify is located on the Rigidbody component; change the mass to a reasonable amount. You can think of the units as kilograms if it helps. Somewhere in the range of 1000 to 3000 would be fine for most cases; generally between 1200 and 2500 is reasonable. Then, on the Car Move Mod script, there is a ton more stats to change:
 * Car Parts To Skin: This is a list of all objects you added the CarPartSkinMod script to
 * Car Wheel Drive: this affects the car's handling, especially when drifting
