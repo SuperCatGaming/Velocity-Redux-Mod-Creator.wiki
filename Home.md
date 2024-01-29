@@ -42,6 +42,8 @@ Table of Contents:
   * [Boost themes](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/wiki/Boost-themes)
   * [Game themes](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/wiki/Game-themes)
   * [Languages](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/wiki/Languages)
+    * [Game translations](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/wiki/Languages#game-translations)
+    * [Mod detail translations](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/wiki/Languages#mod-detail-translations)
   * [Menu backgrounds](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/wiki/Menu-backgrounds)
   * [Horns](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/wiki/Horns)
   * [Worlds](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/wiki/Worlds)
