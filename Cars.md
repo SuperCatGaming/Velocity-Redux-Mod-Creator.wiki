@@ -59,6 +59,7 @@ After you create your prefab, open it in the scene by double clicking it. You ma
 Depending on how the model was made, it may need to be scaled to fit in with the other vehicles. To check the scale, drag your prefab into the main scene hierarchy. To zoom in on it, double click it in the hierarchy. You should see another object there called carSize. The black box is the approximate size of an MST Suzuka, and the track is from Cliffside Realm. These are provided for you to scale your vehicle appropriately.
   
 Also note the rotation of the model. The (prefab) scene should have lightbulb icons that depict the location of the headlights and tail lights. If you can't see them, in the upper right corner of the scene is an indicator for your perspective on the scene. The car's front should be in the positive z direction (facing the same direction as the base of the blue cone).
+
 ![image](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/assets/16313202/84526170-4c4a-4e22-b13c-0090e8581c1b)
 
 # Placing the wheels
