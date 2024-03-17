@@ -125,7 +125,7 @@ If it doesn't have LODs, you can specify the outline material (if none is provid
 Then, you also need to specify any objects that should only be shown with the model part you selected. This can often be left empty. Note that this will not apply the same skin to the objects in the list; this will only toggle their visibility with the body renderer you selected.
 
 ## LODs
-LOD is a method to increase the game's performance by showing less detail the farther away the player is from an object (in this case, the car). If a model has multiple meshes (normally containing "LOD" in the name), then it probably uses LODs. On the model, the LODs are handled by an component called LOD Group.
+LOD is a method to increase the game's performance by showing less detail the farther away the player is from an object (in this case, the car). If a model has multiple meshes (normally containing "LOD" in the name), then it probably uses LODs. On the model, the LODs are handled by a component called LOD Group.
 
 ![image](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/assets/16313202/f4ea8ccc-c68b-4655-b3c0-ba9371ad9783)
 
