@@ -18,7 +18,7 @@ Fill in the details and click "Create Mod". Note that some fields have restricti
 * Version
   * May only contain lowercase letters, numbers, underscores, and periods.
   * Cannot start or end with underscores or periods.
-  * Cannot contain two non-letters/numbers one after the other; so no "..", "__", "._", or "_.".
+  * Cannot contain two non-letters/numbers one after the other; so no "..", "__", ".\_", or "\_.".
   * Cannot be empty.
 
 Assuming no errors occurred, a new folder will be created in the root "Assets" directory with the given name. From here on, this folder will be referred to as your \[Mod folder]. Inside this folder will be three other folders, "Mod", "Scenes", and "SceneData".
