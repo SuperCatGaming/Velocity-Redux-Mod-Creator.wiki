@@ -7,7 +7,7 @@
   After your download is complete, use the installer to install Unity.
   Once you have Unity, you will need to download this project. To do so, at the top of [the main page](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator), click the green "Code" button, and select "Download ZIP".
   
-  ![image](https://github.com/SuperCatGaming/Velocity-Redux-Modding-Tool/assets/16313202/35d8580b-c2c3-4921-bf69-ee0d3b0dd87c)
+  ![image](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/assets/16313202/ff1e4daf-4fa4-4974-a111-70390265f15f)
 
   Unzip the project wherever you want to, but note where the folder is located. Run the Unity editor, and in the menu bar at the top, select \[File > Open Project...]
 
@@ -24,7 +24,7 @@ Then select the folder you unzipped; it should be called "Velocity-Redux-Mod-Cre
 ## The editor
   When you first open Unity, you should see a screen that looks like this:
 
-  ![image](https://github.com/SuperCatGaming/Velocity-Redux-Modding-Tool/assets/16313202/6fca924a-998d-48ce-a454-7e8051ecaaf3)
+  ![image](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/assets/16313202/94918fb6-5c66-4b7f-9133-f735272087ef)
   
   **Inspector**: At the right, highlighted in green, is the inspector. This is the most important widget you need to create a mod. It shows you all the information you need
   about the selected item. If, for some reason, you do not see the inspector, you can open it by pressing \[Ctrl + 3] or through the menu at the top.
@@ -43,11 +43,17 @@ Then select the folder you unzipped; it should be called "Velocity-Redux-Mod-Cre
   you will see the effects (as long as the effects change the appearance of the scene) here. For example, you may use this to make sure you place all the necessary objects on a car
   (such as wheels) in the correct position. Controlling the viewport in the scene may be necessary. Here are the basic controls:
   * Right click and drag: rotates the camera
-  * Middle mouse and drag: pans the camera
+  * Middle click and drag: pans the camera
   * Right click and hold + WASD: move the camera's position
   * Scroll wheel: zooms in and out
 
-On a trackpad, unfortunately it may be difficult or impossible to use some of the functionality. You can also pan by selecting the pan tool in the upper left, and then left click and drag in the scene. In the upper right, you can change which direction the viewport faces by clicking on the cones; unfortunately this is limited to 90° rotations.
+> [!NOTE]
+> On a trackpad, the controls are a little different. Select the view tool in the upper left, and then the controls are as follows:
+> * Hold alt + left click and drag: rotates the camera
+> * Left click and drag: pans the camera
+> * Arrow keys: move the camera's position
+> * Scroll: zooms in and out
+
 
 ![image](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/assets/16313202/a2a925df-756c-4bd3-b5c4-b220d2758af9)
 
@@ -66,7 +72,7 @@ On a trackpad, unfortunately it may be difficult or impossible to use some of th
   They can be edited in the same way as a scene: open a prefab by double clicking the file, and then edit the objects in the hierarchy and their components. To close the prefab
   editor and return to the main scene, just click the arrow next to the prefab name in the hierarchy.
   
-  ![image](https://github.com/SuperCatGaming/Velocity-Redux-Modding-Tool/assets/16313202/3e8a2d6d-2e2b-4701-bb05-e70fdb4d8592)
+  ![image](https://github.com/SuperCatGaming/Velocity-Redux-Mod-Creator/assets/16313202/93d74e0f-36d5-4ac3-ac9f-b7467119f8ac)
 
 > [!TIP]
 > In some cases, it can be useful to have a scene in the background while you edit a prefab (such as for creating events). To do this, access the menu item \[Edit > Project Settings...]. This will open a window like this.
